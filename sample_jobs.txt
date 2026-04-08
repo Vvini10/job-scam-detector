@@ -1,0 +1,19 @@
+FAKE JOB 1:
+We are urgently hiring candidates for work from home jobs. No interview required. Earn ₹50,000 weekly. Pay ₹500 registration fee.
+
+FAKE JOB 2:
+Limited seats available! Join now and start earning instantly. WhatsApp HR immediately.
+
+FAKE JOB 3:
+Earn money easily without experience. Immediate joining. Payment required to start.
+
+--------------------------------------------------
+
+REAL JOB 1:
+We are hiring a Python Developer with knowledge of APIs and databases. Apply through our official website.
+
+REAL JOB 2:
+Looking for Data Analyst with experience in SQL, Excel, and visualization tools.
+
+REAL JOB 3:
+Software Engineer role requiring knowledge of Java, OOP, and system design.
