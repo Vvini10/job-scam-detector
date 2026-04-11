@@ -213,6 +213,9 @@ def support():
     - Verify company website
     - Avoid WhatsApp-only recruiters
     - Check official email domain
+    -Contact us:
+    - help@jobscam.ai
+    - contact@jobscam.in
     """)
 
 # ---------------- MAIN ----------------
